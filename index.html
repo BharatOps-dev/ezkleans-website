@@ -9,15 +9,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
   <a class="brand" href="#home" aria-label="EZ-KleanS Solutions home">
-    <span class="brand-mark">EZ</span><span class="brand-name">KleanS <b>Solutions</b><small>Reimagining Cleaning, Housekeeping & Packaging — the EZ Way...</small></span>
+    <img class="brand-logo" src="ez-kleans-logo.png" alt="EZ-Kleans Solutions — Reimagining Cleaning, Housekeeping & Packaging the EZ Way">
   </a>
   <button class="menu-toggle" aria-label="Open navigation" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
-  <nav class="nav"><a href="#services">Services</a><a href="#products">Product Range</a><a href="#sectors">Who We Serve</a><a href="#about">About</a><a class="nav-cta" href="#contact">Get a Quote</a></nav>
+  <nav class="nav"><a href="#services">Services</a><a href="#cleaning-materials">Cleaning Materials</a><a href="#sectors">Who We Serve</a><a href="#about">About</a><a class="nav-cta" href="#contact">Get a Quote</a></nav>
 </header>
 
 <main>
@@ -43,6 +46,42 @@
   </div>
 </section>
 
+
+<section class="product-showcase section" id="cleaning-materials">
+  <div class="section-heading">
+    <span class="eyebrow">CLEANING MATERIALS & CONSUMABLES</span>
+    <h2>Everything needed to keep<br><em>your spaces spotless.</em></h2>
+    <p>Explore commonly used housekeeping materials for daily cleaning, washroom hygiene and facility operations. Product specifications and quantities can be shared on request.</p>
+  </div>
+  <div class="material-grid">
+    <article class="material-card material-feature">
+      <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1000&q=85" alt="Assorted cleaning bottles and housekeeping chemicals">
+      <div class="material-overlay"><span>01 / CHEMICALS</span><h3>Cleaning Chemicals</h3><p>Floor, toilet, bathroom, glass and multipurpose cleaners, disinfectants and handwash.</p></div>
+    </article>
+    <article class="material-card">
+      <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=85" alt="Cleaning sprays and household cleaning products">
+      <div class="material-overlay"><span>02 / DAILY USE</span><h3>Surface Care</h3><p>Sprays, surface cleaners and routine cleaning essentials.</p></div>
+    </article>
+    <article class="material-card">
+      <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=900&q=85" alt="Mop and floor cleaning equipment">
+      <div class="material-overlay"><span>03 / TOOLS</span><h3>Mops & Cleaning Tools</h3><p>Mops, wipers, brushes, brooms, buckets and floor-care accessories.</p></div>
+    </article>
+    <article class="material-card">
+      <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=900&q=85" alt="Tissue and hygiene consumables">
+      <div class="material-overlay"><span>04 / HYGIENE</span><h3>Washroom Consumables</h3><p>Tissue rolls, hand towels, handwash, dispensers and hygiene supplies.</p></div>
+    </article>
+    <article class="material-card">
+      <img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=900&q=85" alt="Cleaning and waste management supplies">
+      <div class="material-overlay"><span>05 / DISPOSABLES</span><h3>Waste & Disposables</h3><p>Garbage bags, bin liners, paper cups, plates and disposable glasses.</p></div>
+    </article>
+    <article class="material-card material-brand-card">
+      <div class="alright-mark">Alright<span>™</span></div>
+      <div class="material-overlay"><span>06 / OUR PRODUCT RANGE</span><h3>Alright™ Cleaning Range</h3><p>Floor cleaner, bathroom cleaner, toilet bowl cleaner, handwash, dishwash and more.</p></div>
+    </article>
+  </div>
+  <div class="showcase-cta"><p>Looking for a specific product or bulk quantity?</p><a class="button primary" href="#contact">Enquire for Pricing & Availability</a></div>
+</section>
+
 <section class="product-band" id="products"><div class="product-copy"><span class="eyebrow">HOUSEKEEPING SUPPLIES</span><h2>Everyday essentials.<br><em>Institution-ready range.</em></h2><p>Source commonly used housekeeping and facility consumables through one point of contact. Product brands, specifications and availability can be aligned to your requirement.</p><a class="button light" href="#contact">Request Product Catalogue</a></div><div class="product-list"><div> <b>01</b> Cleaning chemicals</div><div><b>02</b> Mops, brooms & tools</div><div><b>03</b> Tissue & washroom products</div><div><b>04</b> Garbage bags & bin liners</div><div><b>05</b> Paper plates, cups & glasses</div><div><b>06</b> Alright™ cleaning product range</div></div></section>
 
 <section class="section sectors" id="sectors"><div class="section-heading"><span class="eyebrow">WHO WE SERVE</span><h2>Supporting spaces<br><em>across sectors.</em></h2></div><div class="sector-grid"><div>Corporate offices & IT parks</div><div>Schools & educational institutions</div><div>Hospitals & healthcare facilities</div><div>Hotels, restaurants & cafés</div><div>Housing societies & residential complexes</div><div>Facility management companies</div><div>Commercial buildings & malls</div><div>Industrial establishments</div></div></section>
@@ -52,6 +91,6 @@
 <section class="contact-section" id="contact"><div class="contact-intro"><span class="eyebrow">LET'S WORK TOGETHER</span><h2>Tell us what<br><em>your site needs.</em></h2><p>Contact us for product enquiries, manpower requirements, façade cleaning assessments or a customised quotation.</p><div class="contact-details"><p><b>Call</b><a href="tel:+918108567993">+91 81085 67993</a></p><p><b>Email</b><a href="mailto:info@alright.co.in">info@alright.co.in</a></p><p><b>Visit</b>Shop 18/04, EWS NL-1A, Buddha Vihar Complex, Sector 10, Nerul (West), Navi Mumbai – 400706</p><p><b>GSTIN</b>27AALFE3543K1Z6</p></div></div>
 <form class="contact-form" onsubmit="sendEnquiry(event)"><h3>Send an enquiry</h3><label>Your name<input required name="name" placeholder="Full name"></label><label>Company / Organisation<input name="company" placeholder="Company name"></label><label>Interested in<select name="service"><option>Housekeeping Materials & Supplies</option><option>Housekeeping Manpower Supply</option><option>Façade & Glazing Cleaning Services</option><option>Multiple services</option></select></label><label>Requirement<textarea required name="message" rows="4" placeholder="Tell us briefly about your requirement"></textarea></label><button class="button primary" type="submit">Send via WhatsApp</button><small>Submitting opens WhatsApp with your enquiry details. No information is stored on this website.</small></form></section>
 </main>
-<footer><div class="footer-brand"><span class="brand-mark">EZ</span><b>EZ-KleanS Solutions</b></div><p>Reimagining Cleaning, Housekeeping & Packaging — the EZ Way...</p><div class="footer-bottom"><span>© <span id="year"></span> EZ-KleanS Solutions. All rights reserved.</span><span>Nerul, Navi Mumbai · GSTIN 27AALFE3543K1Z6</span></div></footer>
+<footer><div class="footer-brand"><img class="footer-logo" src="ez-kleans-logo.png" alt="EZ-Kleans Solutions"></div><p>Reimagining Cleaning, Housekeeping & Packaging — the EZ Way...</p><div class="footer-bottom"><span>© <span id="year"></span> EZ-KleanS Solutions. All rights reserved.</span><span>Nerul, Navi Mumbai · GSTIN 27AALFE3543K1Z6</span></div></footer>
 <script src="script.js"></script>
 </body></html>
